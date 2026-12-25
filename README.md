@@ -1,5 +1,7 @@
 # GPUCloudHost Releases
 
+**Quick Links:** [Download v1.0.0 (.msi)](https://github.com/IshanRastogi98/GPUCloudHost-Releases/releases/tag/v1.0.0) · [Control Plane](https://gpu-cloud-pi.vercel.app/) · [Release Notes](RELEASE_NOTES_v1.0.0.md) · [SHA-256 Checksums](SHA256SUMS.txt)
+
 Official Windows installer releases for **GPUCloudHost** — the zero-trust host desktop app for [GPUCloud](https://gpu-cloud-pi.vercel.app).
 
 > **Latest Release:** [`v1.0.0`](../../releases/tag/v1.0.0) · **File:** `GPUCloudHost_1.0.0_x64_en-US.msi` (`3.84 MiB`)
